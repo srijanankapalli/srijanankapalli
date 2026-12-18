@@ -4,7 +4,7 @@
 
 # Hey, I'm Srijan 👋
 
-### Computer Science Engineer | AI & ML Enthusiast
+### Computer Science Engineer
 
 *Building things with code, exploring AI, and turning ideas into projects.*
 
@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning** at **PES University, Bengaluru**.
+I'm a Computer Science Engineering student at **PES University Bengaluru**.
 
 I enjoy solving problems, building software, and exploring how technology can be used to create practical solutions.
 
