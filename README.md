@@ -9,7 +9,7 @@ Developed and maintained the official website for the International Conference o
 
 - **Tech Stack:** Next.js, React, TypeScript, Tailwind CSS
 - **Work:** Website development, responsive navigation, proceedings integration, metadata and deployment.
-- **Live Website:** [Visit IEEE ETCC](YOUR_LIVE_WEBSITE_URL)
+- **Live Website:** [Visit IEEE ETCC](etcc.pes.edu)
 - **Source Code:** [Institutional Repository](https://github.com/etccpesu-srijan/PES-IEEE-Conference-Site)
 
 ## 💻 Technologies
@@ -20,4 +20,4 @@ Developed and maintained the official website for the International Conference o
 - Git & GitHub
 
 ## 🎓 Education
-PES University — B.Tech, Computer Science Engineering (AI & ML)
+PES University — B.Tech, Computer Science Engineering (CSE)
