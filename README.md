@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Srijan 👋
 
-<!--
-**srijanankapalli/srijanankapalli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at PES University.
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### IEEE ETCC 2027 – Conference Website
+Developed and maintained the official website for the International Conference on Emerging Technologies in Computing and Communication (ETCC 2027).
+
+- **Tech Stack:** Next.js, React, TypeScript, Tailwind CSS
+- **Work:** Website development, responsive navigation, proceedings integration, metadata and deployment.
+- **Live Website:** [Visit IEEE ETCC](YOUR_LIVE_WEBSITE_URL)
+- **Source Code:** [Institutional Repository](https://github.com/etccpesu-srijan/PES-IEEE-Conference-Site)
+
+## 💻 Technologies
+- C / C++
+- Python
+- JavaScript / TypeScript
+- React / Next.js
+- Git & GitHub
+
+## 🎓 Education
+PES University — B.Tech, Computer Science Engineering (AI & ML)
