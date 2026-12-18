@@ -75,7 +75,7 @@ Development and maintenance of the official website for the International Confer
 
 **PES University, Bengaluru**
 
-B.Tech — Computer Science and Engineering (AI & ML)
+B.Tech — Computer Science and Engineering
 
 ---
 
